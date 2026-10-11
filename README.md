@@ -25,7 +25,7 @@ Whether I am engineering low-level C++ physical simulations, writing eBPF tools 
 
 ### What I've Been Building:
 
-* **3D Autonomous Interceptor Simulation:** Architected a C++ and MuJoCo environment from scratch for drone guidance logic and physics rendering.
+* **3D Autonomous Interceptor Simulation:** Architected a Python and MuJoCo environment from scratch for drone guidance logic and physics rendering.
 * **Full-Stack E-commerce Platform:** Designed and deployed a multilingual storefront utilizing Next.js App Router, TypeScript, Tailwind, and Supabase.
 * **Rocket Trajectory Simulator:** Built a 3D physics-based simulation in Python modeling thrust, gravity, and aerodynamic drag.
 * **Systems Tools:** Engineered a C-based assembly language assembler and an automated eBPF network driver recovery tool for Linux.
